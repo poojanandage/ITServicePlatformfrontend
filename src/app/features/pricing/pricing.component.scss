@@ -1,0 +1,53 @@
+.page-banner {
+  padding: 80px 0;
+  background: #fff7fa;
+}
+
+.page-banner span {
+  color: #8e174f;
+  font-weight: 700;
+}
+
+.page-banner h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.pricing-card {
+  height: 100%;
+  padding: 35px 25px;
+  border: 1px solid #f0e3e9;
+  border-radius: 14px;
+  transition: .3s;
+}
+
+.pricing-card:hover {
+  border-color: #8e174f;
+  box-shadow: 0 12px 30px #8e174f15;
+}
+
+.pricing-card h2 {
+  color: #8e174f;
+  font-size: 34px;
+  margin: 20px 0;
+}
+
+.pricing-card p {
+  color: #777;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+}
+
+.pricing-card li {
+  margin-bottom: 14px;
+}
+
+.pricing-card li i {
+  color: #c2185b;
+  margin-right: 8px;
+}

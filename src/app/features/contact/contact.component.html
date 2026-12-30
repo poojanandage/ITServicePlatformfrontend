@@ -1,0 +1,94 @@
+
+<section class="page-banner text-center">
+  <div class="container">
+    <span>CONTACT US</span>
+    <h1>Let's Discuss Your Next Project</h1>
+    <p>Tell us what you need. Our team will be happy to help.</p>
+  </div>
+</section>
+
+<section class="section-padding">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-lg-5">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>We would love to hear about your project and business goals.</p>
+
+        <div class="contact-detail">
+          <i class="bi bi-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <p>info&#64;elvora.com</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="bi bi-telephone"></i>
+          <div>
+            <strong>Phone</strong>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <i class="bi bi-geo-alt"></i>
+          <div>
+            <strong>Location</strong>
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <form class="contact-form" (ngSubmit)="submitContact()">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label>Your Name *</label>
+              <input class="form-control" name="name"
+                [(ngModel)]="contact.name" required>
+            </div>
+
+            <div class="col-md-6">
+              <label>Email *</label>
+              <input type="email" class="form-control" name="email"
+                [(ngModel)]="contact.email" required>
+            </div>
+
+            <div class="col-md-6">
+              <label>Phone</label>
+              <input class="form-control" name="phone"
+                [(ngModel)]="contact.phone">
+            </div>
+
+            <div class="col-md-6">
+              <label>Service</label>
+              <select class="form-select" name="service"
+                [(ngModel)]="contact.service">
+                <option value="">Select service</option>
+                <option>Web Development</option>
+                <option>Mobile App Development</option>
+                <option>UI/UX Design</option>
+                <option>Cloud Solutions</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label>Project Details *</label>
+              <textarea class="form-control" rows="5" name="message"
+                [(ngModel)]="contact.message" required></textarea>
+            </div>
+
+            <div class="col-12">
+              <button class="btn btn-brand" type="submit">
+                Send Message <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>

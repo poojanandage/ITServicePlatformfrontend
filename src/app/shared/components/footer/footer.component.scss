@@ -1,0 +1,102 @@
+
+.site-footer {
+  background: #21121b;
+  color: #e9dfe5;
+  padding: 65px 0 20px;
+}
+
+.footer-brand {
+  color: white;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.footer-brand span {
+  color: #ed78a8;
+}
+
+.site-footer h5 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.site-footer p {
+  color: #c8b9c2;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.site-footer a {
+  display: block;
+  color: #c8b9c2;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.site-footer a:hover {
+  color: #ed78a8;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  font-size: 19px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #49313e;
+  margin-top: 45px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom div {
+  display: flex;
+  gap: 20px;
+}
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+  }
+
+//   .brand-name {
+//     color: #F9A8D4;
+//     font-family: 'Inter', 'Segoe UI', sans-serif;
+//     font-size: 26px;
+//     font-weight: 700;
+//     letter-spacing: 0.5px;
+//   }
+
+.brand-name {
+  background: linear-gradient(135deg, #F9A8D4 0%, #E83E8C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+}
+@media (max-width: 576px) {
+  .footer-bottom {
+    flex-direction: column;
+  }
+}

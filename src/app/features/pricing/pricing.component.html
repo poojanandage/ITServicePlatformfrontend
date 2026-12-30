@@ -1,0 +1,32 @@
+
+<section class="page-banner text-center">
+  <div class="container">
+    <span>OUR PRICING</span>
+    <h1>Choose The Right Plan For Your Business</h1>
+    <p>Flexible packages for different business needs.</p>
+  </div>
+</section>
+
+<section class="section-padding">
+  <div class="container">
+    <div class="row g-4 justify-content-center">
+      @for (plan of plans; track plan.name) {
+        <div class="col-lg-4 col-md-6">
+          <div class="pricing-card">
+            <h3>{{ plan.name }}</h3>
+            <p>{{ plan.description }}</p>
+            <h2>{{ plan.price }}</h2>
+            <ul>
+              @for (feature of plan.features; track feature) {
+                <li><i class="bi bi-check-circle-fill"></i> {{ feature }}</li>
+              }
+            </ul>
+            <a routerLink="/contact" class="btn btn-brand w-100">
+              Get Started
+            </a>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

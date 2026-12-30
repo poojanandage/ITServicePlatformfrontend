@@ -1,0 +1,26 @@
+
+<section class="page-banner text-center">
+  <div class="container">
+    <span>OUR PORTFOLIO</span>
+    <h1>Projects That Showcase Our Expertise</h1>
+    <p>Explore examples of the digital solutions we create.</p>
+  </div>
+</section>
+
+<section class="section-padding">
+  <div class="container">
+    <div class="row g-4">
+      @for (project of projects; track project.title) {
+        <div class="col-lg-4 col-md-6">
+          <div class="project-card">
+            <img [src]="project.image" [alt]="project.title">
+            <div class="project-info">
+              <span>{{ project.category }}</span>
+              <h4>{{ project.title }}</h4>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

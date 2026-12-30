@@ -1,0 +1,35 @@
+
+<section class="page-banner text-center">
+  <div class="container">
+    <span>OUR SERVICES</span>
+    <h1>Technology Solutions For Every Business</h1>
+    <p>Explore our services designed to support your digital growth.</p>
+  </div>
+</section>
+
+<section class="section-padding">
+  <div class="container">
+    <div class="row g-4">
+      @for (service of services; track service.title) {
+        <div class="col-lg-4 col-md-6">
+          <div class="service-box">
+            <i class="bi" [class]="service.icon"></i>
+            <h4>{{ service.title }}</h4>
+            <p>{{ service.description }}</p>
+            <a routerLink="/contact">Request a Quote
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="cta-section text-center">
+  <div class="container">
+    <h2>Need a Custom Technology Solution?</h2>
+    <p>Let's discuss your requirements.</p>
+    <a routerLink="/contact" class="btn btn-light">Contact Us</a>
+  </div>
+</section>

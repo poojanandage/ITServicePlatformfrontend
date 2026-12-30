@@ -1,0 +1,79 @@
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+
+
+        <a class="navbar-brand" routerLink="/" (click)="closeMenu()" aria-label="Elvora home">
+  <svg class="brand-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="logoPink" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#F9A8D4"/>
+        <stop offset="100%" stop-color="#E83E8C"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Geometric E -->
+    <path d="M20 18 H78 L64 33 H38 V43 H66 L53 57 H38 V67 H78 L63 82 H20 Z" fill="#FFFFFF"/>
+
+    <!-- V-shaped pink accent -->
+    <path d="M62 43 H73 L77 54 L84 35 H95 L81 68 H73 Z" fill="url(#logoPink)"/>
+  </svg>
+
+  <span class="brand-name">Elvora</span>
+</a>
+
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        aria-label="Toggle navigation"
+        [attr.aria-expanded]="menuOpen"
+        (click)="toggleMenu()">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="navbar-collapse" [class.show]="menuOpen">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a routerLink="/" routerLinkActive="active"
+               [routerLinkActiveOptions]="{exact:true}"
+               class="nav-link" (click)="closeMenu()">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/about" routerLinkActive="active"
+               class="nav-link" (click)="closeMenu()">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/services" routerLinkActive="active"
+               class="nav-link" (click)="closeMenu()">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/portfolio" routerLinkActive="active"
+               class="nav-link" (click)="closeMenu()">Portfolio</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/pricing" routerLinkActive="active"
+               class="nav-link" (click)="closeMenu()">Pricing</a>
+          </li>
+
+          <li class="nav-item">
+            <a routerLink="/contact" routerLinkActive="active"
+               class="nav-link" (click)="closeMenu()">Contact</a>
+          </li>
+        </ul>
+
+        <div class="header-actions">
+          <a routerLink="/login" class="login-link">Login</a>
+          <a routerLink="/contact" class="btn btn-brand">Get Started</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+</header>
